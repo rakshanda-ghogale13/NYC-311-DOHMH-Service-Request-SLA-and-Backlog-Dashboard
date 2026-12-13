@@ -5,7 +5,7 @@ A Power BI dashboard that tracks how well NYC 311 service requests handled by th
 **Tools:** Excel Power Query, SQL, Power BI (DAX)
 **Data:** 40,876 service requests created 1 Jan to 30 Jun 2026, measured as of 14 Oct 2026
 
-![Overview]("C:\Users\RAKSHANDA\OneDrive\Desktop\3rd project\Overview.png")
+![Overview](Overview.png)
 
 ---
 
