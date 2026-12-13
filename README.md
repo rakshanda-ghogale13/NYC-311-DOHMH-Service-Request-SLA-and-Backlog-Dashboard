@@ -55,8 +55,8 @@ These follow from the findings above. They are suggestions for review, not resul
 | Drivers | Top 10 complaint types by breaches, breach % by borough, breached vs met for the top 5 types, median vs P90 resolution time |
 | Definitions | Every metric explained in plain English, plus notes and limitations |
 
-![Drivers]("C:\Users\RAKSHANDA\OneDrive\Desktop\3rd project\Overview.png")
-![Definitions]("C:\Users\RAKSHANDA\OneDrive\Desktop\3rd project\Overview.png")
+![Drivers](Drivers.png)
+![Definitions](Definitions.png)
 
 ## Approach
 
